@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Feria UTP 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Glass -->
+    <header class="glass-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>FeriaUTP 2025</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="programas.html" class="nav-link"><i class="fas fa-book"></i> Programas</a></li>
+                    <li><a href="horarios.html" class="nav-link"><i class="fas fa-clock"></i> Horarios</a></li>
+                    <li><a href="registro.html" class="nav-link active highlight"><i class="fas fa-user-plus"></i> Registro</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section Registro -->
+    <section class="register-hero">
+        <div class="container">
+            <h1 class="hero-title">
+                <span class="title-main">Registro Feria</span>
+                <span class="title-year">2025</span>
+            </h1>
+            <p class="hero-subtitle">Únete a la experiencia educativa más importante del año y asegura tu futuro profesional</p>
+            <div class="hero-buttons">
+                <a href="#formulario" class="btn btn-primary">
+                    <i class="fas fa-edit"></i>
+                    Completar Registro
+                </a>
+                <a href="horarios.html" class="btn btn-secondary">
+                    <i class="fas fa-calendar-check"></i>
+                    Ver Horarios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Registro -->
+    <section id="formulario" class="register-container">
+        <div class="container">
+            <div class="register-form-container">
+                <h2 class="section-title text-center">Formulario de Registro</h2>
+                <p class="section-subtitle text-center">Completa tus datos para reservar tu lugar en la Feria Académica 2025</p>
+                
+                <form class="formulario-registro">
+                    <!-- Información Personal -->
+                    <div class="form-group">
+                        <label for="nombre">
+                            <i class="fas fa-user"></i>
+                            Nombre Completo
+                        </label>
+                        <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Ej: María González Pérez" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                Correo Electrónico
+                            </label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="ejemplo@correo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">
+                                <i class="fas fa-phone"></i>
+                                Teléfono
+                            </label>
+                            <input type="tel" id="telefono" name="telefono" class="form-control" placeholder="+507 6000-0000">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="edad">
+                                <i class="fas fa-birthday-cake"></i>
+                                Edad
+                            </label>
+                            <input type="number" id="edad" name="edad" class="form-control" placeholder="18" min="16" max="60">
+                        </div>
+                        <div class="form-group">
+                            <label for="colegio">
+                                <i class="fas fa-school"></i>
+                                Colegio/Universidad
+                            </label>
+                            <input type="text" id="colegio" name="colegio" class="form-control" placeholder="Institución de procedencia">
+                        </div>
+                    </div>
+
+                    <!-- Intereses Académicos -->
+                    <div class="form-group">
+                        <label for="carrera">
+                            <i class="fas fa-graduation-cap"></i>
+                            Carrera de Mayor Interés
+                        </label>
+                        <select id="carrera" name="carrera" class="form-control" required>
+                            <option value="">Selecciona una carrera</option>
+                            <option value="sistemas">Ingeniería en Sistemas Computacionales</option>
+                            <option value="civil">Ingeniería Civil</option>
+                            <option value="administracion">Administración de Empresas</option>
+                            <option value="industrial">Ingeniería Industrial</option>
+                            <option value="marketing">Licenciatura en Marketing Digital</option>
+                            <option value="electrica">Ingeniería Eléctrica</option>
+                            <option value="psicologia">Psicología Organizacional</option>
+                            <option value="biotecnologia">Ingeniería en Biotecnología</option>
+                            <option value="otra">Otra carrera</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="charla">
+                            <i class="fas fa-calendar-check"></i>
+                            Charlas de Interés (Múltiple selección)
+                        </label>
+                        <select id="charla" name="charla" class="form-control" multiple size="4">
+                            <option value="ia">Lunes 8:30 AM - Inteligencia Artificial</option>
+                            <option value="sostenible">Lunes 8:30 AM - Infraestructuras Sostenibles</option>
+                            <option value="emprendimiento">Lunes 8:30 AM - Emprendimiento Digital</option>
+                            <option value="procesos">Martes 10:00 AM - Optimización de Procesos</option>
+                            <option value="tendencias">Martes 10:00 AM - Tendencias Marketing 2025</option>
+                            <option value="renovables">Martes 10:00 AM - Energías Renovables</option>
+                            <option value="bienestar">Miércoles 11:30 AM - Bienestar Organizacional</option>
+                            <option value="salud">Miércoles 11:30 AM - Innovación en Salud</option>
+                            <option value="ciberseguridad">Miércoles 11:30 AM - Ciberseguridad</option>
+                        </select>
+                        <small class="text-muted">Mantén presionada la tecla Ctrl para seleccionar múltiples opciones</small>
+                    </div>
+
+                    <!-- Información Adicional -->
+                    <div class="form-group">
+                        <label for="nivel">
+                            <i class="fas fa-user-graduate"></i>
+                            Nivel Académico Actual
+                        </label>
+                        <select id="nivel" name="nivel" class="form-control">
+                            <option value="">Selecciona tu nivel</option>
+                            <option value="secundaria">Estudiante de Secundaria</option>
+                            <option value="egresado">Egresado de Secundaria</option>
+                            <option value="universitario">Estudiante Universitario</option>
+                            <option value="profesional">Profesional</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="como-se-entero">
+                            <i class="fas fa-bullhorn"></i>
+                            ¿Cómo te enteraste de la feria?
+                        </label>
+                        <select id="como-se-entero" name="como-se-entero" class="form-control">
+                            <option value="">Selecciona una opción</option>
+                            <option value="redes-sociales">Redes Sociales</option>
+                            <option value="colegio">Mi Colegio/Universidad</option>
+                            <option value="amigos">Amigos/Familiares</option>
+                            <option value="email">Email Institucional</option>
+                            <option value="web">Sitio Web UTP</option>
+                            <option value="prensa">Prensa/Medios</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comentarios">
+                            <i class="fas fa-comments"></i>
+                            Comentarios o Preguntas Específicas
+                        </label>
+                        <textarea id="comentarios" name="comentarios" class="form-control" rows="4" placeholder="¿Tienes alguna pregunta específica sobre alguna carrera o proceso de admisión?"></textarea>
+                    </div>
+
+                    <!-- Términos y Condiciones -->
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="terminos" name="terminos" required>
+                            <label for="terminos" class="checkbox-label">
+                                Acepto los <a href="#" class="link">términos y condiciones</a> y autorizo el tratamiento de mis datos personales según la política de privacidad de la UTP.
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter" checked>
+                            <label for="newsletter" class="checkbox-label">
+                                Deseo recibir información sobre futuros eventos, becas y oportunidades académicas.
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Botón de Envío -->
+                    <div class="form-submit">
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Registro
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Información de Confirmación -->
+            <div class="features-grid mt-3">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <h3>Confirmación Inmediata</h3>
+                    <p>Recibirás un código QR único para tu acceso rápido el día del evento</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <h3>Email de Confirmación</h3>
+                    <p>Te enviaremos todos los detalles y recordatorios a tu correo electrónico</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Soporte Personalizado</h3>
+                    <p>Nuestro equipo estará disponible para resolver cualquier duda</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="modern-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>FeriaUTP 2025</span>
+                    </div>
+                    <p>Transformando el futuro de la educación en Panamá a través de la innovación y excelencia académica.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Campus Victor Levi Sasso, Vía Centenario</p>
+                    <p><i class="fas fa-phone"></i> +507 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> feria.academica@utp.ac.pa</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Universidad Tecnológica de Panamá. Todos los derechos reservados. | Designed with <i class="fas fa-heart" style="color: var(--accent);"></i> for future leaders</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
